@@ -16,7 +16,7 @@ def home():
         if operation == "+":
             result = num1 + num2
         elif operation == "-":
-            result == num1 - num2
+            result = num1 - num2
         elif operation == "*":
             result = num1 * num2
         elif operation == "/":
@@ -25,7 +25,10 @@ def home():
             else:
                 result = "Cannot Divide by Zero"
 
-        return render_template("index.html", result = result)
+        if isinstance(result, float) and result == int(result):
+            result == int(result)
+
+    return render_template("index.html", result = result)
     
 if __name__ == "__main__":
     app.run(debug=True)
