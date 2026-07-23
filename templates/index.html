@@ -1,18 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculator</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
+
 <body>
     <div class="Calculator">
         <div class="display">
-            <div class="expression" id="result"></div>
+            <div class="expression" id="expression"></div>
             <div class="result" id="result">0</div>
         </div>
-        
+
         <div class="button">
 
             <!-- ROW 1 -->
@@ -26,14 +28,14 @@
             <button class="btn" onclick="appendNum('7')">7</button>
             <button class="btn" onclick="appendNum('8')">8</button>
             <button class="btn" onclick="appendNum('9')">9</button>
-            <button class="btn btn-operator" onclick="appendOp('*')">x</button>
+            <button class="btn-operator" onclick="appendOp('*')">x</button>
 
 
             <!-- ROW 3 -->
             <button class="btn" onclick="appendNum('4')">4</button>
             <button class="btn" onclick="appendNum('5')">5</button>
             <button class="btn" onclick="appendNum('6')">6</button>
-            <button class="'btn-operator" onclick="appendOp('-')">-</button>
+            <button class="btn-operator" onclick="appendOp('-')">-</button>
 
 
             <!-- ROW 4 -->
@@ -45,10 +47,11 @@
             <!-- ROW 5 -->
             <button class="btn btn-zero" onclick="appendNum('0')">0</button>
             <button class="btn" onclick="appendOp('.')">.</button>
-            <button class="btn btn-equal" onclick="appendNum('=')">=</button>
+            <button class="btn-equal" onclick="calculate()">=</button>
         </div>
     </div>
 
-    
+
 </body>
+
 </html>

@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.Calculator {
+  margin: 30px auto;
+  width: 280px;
+  border: 1px solid black;
+}
+
+.display {
+  padding: 10px;
+  text-align: right;
+}
+
+.button {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  padding: 10px;
+}
+
+.btn, .btn-utilty, .btn-operator, .btn-zero, .btn-equal {
+  padding: 20px;
+  border: 1px solid black;
+  font-size: 18px;
+  background: #f0f0f0;
+  border-radius: 11px;
+}
+
+.btn-zero {
+grid-column: span 2;
+} 
